@@ -738,6 +738,17 @@ export function GraphExplorer({
                           {children}
                         </a>
                       ),
+                      img: ({ src, alt, title }) =>
+                        alt === "float-left" ? (
+                          <img
+                            className={styles.floatLeftImage}
+                            src={src}
+                            title={title}
+                            alt=""
+                          />
+                        ) : (
+                          <img src={src} alt={alt} title={title} />
+                        ),
                     }}
                   >
                     {prepareDocumentMarkdown(selectedPreviewContent)}

@@ -2127,6 +2127,34 @@
   text-align: left;
 }
 
+/* Media cells: keep them at the image's natural width so long text in
+   sibling columns cannot squeeze portrait screenshots into a sliver. */
+.markdownBody td:has(> img),
+.previewMarkdown td:has(> img) {
+  width: max-content;
+  vertical-align: top;
+}
+
+.markdownBody td > img,
+.previewMarkdown td > img {
+  margin: 0.25rem auto;
+}
+
+/* `|float-left` embed alias: image on the left, text wraps around it. */
+.markdownBody .floatLeftImage,
+.previewMarkdown .floatLeftImage {
+  float: left;
+  margin: 0.4rem 1.5rem 0.75rem 0;
+}
+
+@media (max-width: 767px) {
+  .markdownBody .floatLeftImage,
+  .previewMarkdown .floatLeftImage {
+    float: none;
+    margin: 1rem auto;
+  }
+}
+
 .documentFooter {
   padding-top: 3rem;
   border-top: 1px solid var(--blog-line);
