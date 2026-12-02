@@ -34,3 +34,6 @@ Nhưng lý thuyết thì lúc nào cũng đẹp đẽ, còn thực tế lại l�
 Chấp nhận những ngày mình không hoàn thành mục tiêu. Cuộc sống đôi khi có nhiều biến số mà ta không tài nào kiểm soát được, tôi cũng sẽ không tránh được những ngày buồn hay downmood, cả ngày vật vờ không làm được gì cả. Chấp nhận những khoảnh khắc yếu đuối của bản thân và khắc phục nó, bước tiếp.
 
 Hy vọng một ngày tôi sẽ được sống với hình ảnh mà tôi luôn hằng mong ước.
+
+
+[Đọc tiếp: Tôi đi tìm cho mình một khoảng dừng →](/blog/toi-di-tim-mot-khoang-dung)

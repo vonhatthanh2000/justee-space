@@ -117,3 +117,6 @@ Những tâm lý bất ổn của tôi, phần lớn đến từ việc thực t
 Chuyến đi này có những trục trặc ngoài ý muốn, may là vẫn chưa xảy ra vấn đề gì quá nghiêm trọng. Tuy nhiên, chính những điều đó làm chuyến đi này đáng nhớ hơn nhiều. Tôi liên tưởng chuyến đi này đến những việc xảy ra gần đây trong cuộc đời mình, rõ ràng phải có những chông gai, khó khăn thì mới tạo nên sự cứng rắn của tôi ở hiện tại.
 
 Một chuyến đi đáng nhớ.
+
+
+[Đọc tiếp: Bài học cho tuổi mới, một năm không dễ dàng nhưng đáng nhớ →](/blog/mot-nam-khong-de-dang-nhung-dang-gia)
